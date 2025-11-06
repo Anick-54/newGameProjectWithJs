@@ -1,0 +1,14 @@
+.Main{
+    border: 5px solid black;
+    border-radius: 50px;
+    width: 600px;
+    height: 400px;
+    margin: auto;
+    text-align: center;
+}
+.secondUi{
+    display: none;
+}
+.thridUi{
+    display: none;
+}
