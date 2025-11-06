@@ -6,6 +6,9 @@
     margin: auto;
     text-align: center;
 }
+.fristInput{
+    text-align: center;
+}
 .secondUi{
     display: none;
 }
