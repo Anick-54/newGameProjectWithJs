@@ -1,14 +1,38 @@
-.Main{
-    border: 5px solid black;
+/* .mainOne{
+    background-image: url('/images/bg.jpg');
+     background-size: cover;
+     background-repeat: no-repeat;
+    background-position: center;
+    width: 2000px;
+    height: 1000px;
+    
+    
+} */
+
+.sec1{
+    color: rgb(7, 12, 17);
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+    
+}
+.main2{
+    background-color: rgb(245, 245, 247);
+    border: 3px solid black;
     border-radius: 50px;
     width: 600px;
     height: 400px;
     margin: auto;
     text-align: center;
 }
-.fristInput{
+.Error{
+    color: red;
+}
+.textIn{
     text-align: center;
 }
+   
+
 .secondUi{
     display: none;
 }

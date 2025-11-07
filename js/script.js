@@ -8,9 +8,9 @@ let fristUi = document.querySelector(".fristUi");
  let secondInputBtn = document.querySelector(".secondInputBtn");
  let secondHeading = document.querySelector(".secondHeading");
  let secondUiError = document.querySelector(".secondUiError");
- let thirdUiHeading = document.querySelector(".thirdUiHeading")
+ let thirdUiHeading = document.querySelector(".thirdUiHeading");
  
- let thridUi = document.querySelector(".thirdUi");
+ let thridUi = document.querySelector(".thridUi");
 
 
  fristInputBtn.addEventListener("click",()=>{
@@ -19,8 +19,7 @@ let fristUi = document.querySelector(".fristUi");
         fristUiError.innerHTML = "Please Enter Your Name";
     }else if (value == " "){
         fristUiError.innerHTML = "Please Fill The Input";
-
-    }else{
+    }else {
         fristUi.style.display = "none";
         secondUi.style.display = "block";
         secondHeading.innerHTML = " Wellcome Mr "  + fristInput.value;
@@ -35,10 +34,14 @@ let fristUi = document.querySelector(".fristUi");
     }else if (value == " "){
         secondUiError.innerHTML = "Please Fill The Input";
 
+    }else if (value > 10 || value <= 0) {
+        secondUiError.innerHTML = "Enter The Value Of 1 To 10";
+
+        
     }else{
         secondUi.style.display = "none";
         thridUi.style.display = "block";
-        thirdUiHeading.innerHTML = " Wellcome ";
+        thirdUiHeading.innerHTML = " This is Last Step ";
 
     }  
 
